@@ -1,5 +1,3 @@
-**Idea #1:**
-<br>
 Minigames
 <br>
 * Assortment of different minigames
