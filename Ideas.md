@@ -8,7 +8,6 @@ Minigames
 Types of Minigames
 <br>
 * Galaga
-* 
 
 
 
