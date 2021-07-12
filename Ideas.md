@@ -5,8 +5,7 @@ Minigames
 <br>
 Types of Minigames
 <br>
-* Galaga
-
+* 2048
 
 
 
