@@ -1,13 +1,10 @@
 Minigames
 <br>
-* Assortment of different minigames
-* to progress to the next minigame, you have to progress far enough in the current minigame you are in
-<br>
-Types of Minigames
-<br>
-* 2048
-* Flappy Bird
+> at least 3 different minigames
+> at start page, you choose which game to unlock first
+> 
 
+* 2048
 
 
 
