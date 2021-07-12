@@ -7,7 +7,6 @@ Types of Minigames
 <br>
 * 2048
 * Flappy Bird
-*
 
 
 
